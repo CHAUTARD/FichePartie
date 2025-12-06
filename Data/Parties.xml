@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Rencontre nom_competition="Exemple Pro A/B">
+    
+    <Equipe id="1" nom="Équipe A-D (Domicile)">
+        <Joueur lettre="A" nom="Martin" prenom="Alexandre" points="1800"/>
+        <Joueur lettre="B" nom="Dubois" prenom="Nicolas" points="1650"/>
+        <Joueur lettre="C" nom="Petit" prenom="Sophie" points="1400"/>
+        <Joueur lettre="D" nom="Leroy" prenom="David" points="1950"/>
+    </Equipe>
+    <Equipe id="2" nom="Équipe W-Z (Visiteur)">
+        <Joueur lettre="W" nom="Bernard" prenom="Lucie" points="1750"/>
+        <Joueur lettre="X" nom="Thomas" prenom="Julien" points="1550"/>
+        <Joueur lettre="Y" nom="Robert" prenom="Emma" points="1350"/>
+        <Joueur lettre="Z" nom="Richard" prenom="Antoine" points="2000"/>
+    </Equipe>
+    
+    <Parties>
+        <Partie numero="1" type="Simple" equipe1_joueur="A" equipe2_joueur="W"/>
+        <Partie numero="2" type="Simple" equipe1_joueur="B" equipe2_joueur="X"/>
+        <Partie numero="3" type="Simple" equipe1_joueur="C" equipe2_joueur="Y"/>
+        <Partie numero="4" type="Simple" equipe1_joueur="D" equipe2_joueur="Z"/>
+        <Partie numero="5" type="Simple" equipe1_joueur="A" equipe2_joueur="X"/>
+        <Partie numero="6" type="Simple" equipe1_joueur="B" equipe2_joueur="W"/>    
+        <Partie numero="7" type="Simple" equipe1_joueur="D" equipe1_joueur="Y"/>     
+        <Partie numero="8" type="Simple" equipe1_joueur="C" equipe2_joueur="Z"/>
+        
+        <Partie numero="9" type="Double" nom_double="Double 1" equipe1_joueurs="A, B" equipe2_joueurs="W, X"/>
+        <Partie numero="10" type="Double" nom_double="Double 2" equipe1_joueurs="C, D" equipe2_joueurs="Y, Z"/>
+        
+        <Partie numero="11" type="Simple" equipe1_joueur="A" equipe2_joueur="Y"/>
+        <Partie numero="12" type="Simple" equipe1_joueur="C" equipe2_joueur="W"/>
+        <Partie numero="13" type="Simple" equipe1_joueur="D" equipe2_joueur="X"/>     
+        <Partie numero="14" type="Simple" equipe1_joueur="B" equipe2_joueur="Z"/>
+    </Parties>
+</Rencontre>
